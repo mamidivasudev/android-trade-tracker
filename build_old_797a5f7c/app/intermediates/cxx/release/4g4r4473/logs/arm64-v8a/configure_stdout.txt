@@ -1,0 +1,20 @@
+Not searching for unused variables given on the command line.
+Not searching for unused variables given on the command line.
+-- The C compiler identification is Clang 18.0.1
+-- The C compiler identification is Clang 18.0.1
+-- The CXX compiler identification is Clang 18.0.1
+-- The CXX compiler identification is Clang 18.0.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: C:/Users/vasudevm/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe
+-- Check for working C compiler: C:/Users/vasudevm/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe
+-- Check for working C compiler: C:/Users/vasudevm/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe - broken
+-- Configuring incomplete, errors occurred!
+See also "D:/MY FOLDER/AndroidCodes/Tcalculator/build/.cxx/release/4g4r4473/arm64-v8a/CMakeFiles/CMakeOutput.log".
+See also "D:/MY FOLDER/AndroidCodes/Tcalculator/build/.cxx/release/4g4r4473/arm64-v8a/CMakeFiles/CMakeError.log".
+-- Check for working C compiler: C:/Users/vasudevm/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe - broken
+-- Configuring incomplete, errors occurred!
+See also "D:/MY FOLDER/AndroidCodes/Tcalculator/build/.cxx/release/4g4r4473/arm64-v8a/CMakeFiles/CMakeOutput.log".
+See also "D:/MY FOLDER/AndroidCodes/Tcalculator/build/.cxx/release/4g4r4473/arm64-v8a/CMakeFiles/CMakeError.log".
